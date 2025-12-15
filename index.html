@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Netflix Account Store - Premium Accounts</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+      color: #333;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      color: white;
+      margin-bottom: 50px;
+      padding: 40px 20px;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+    }
+    header p {
+      font-size: 1.1em;
+      opacity: 0.9;
+    }
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+      margin-bottom: 50px;
+    }
+    .plan-card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+      overflow: hidden;
+    }
+    .plan-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 15px 40px rgba(221, 51, 51, 0.3);
+    }
+    .plan-card.featured {
+      border: 3px solid #dd3333;
+      transform: scale(1.05);
+    }
+    .plan-header {
+      margin-bottom: 20px;
+    }
+    .plan-header h2 {
+      color: #dd3333;
+      font-size: 1.8em;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 2.2em;
+      font-weight: bold;
+      color: #dd3333;
+      margin: 15px 0;
+    }
+    .price span {
+      font-size: 0.6em;
+      color: #666;
+    }
+    .features {
+      list-style: none;
+      margin: 20px 0;
+    }
+    .features li {
+      padding: 8px 0;
+      color: #555;
+      border-bottom: 1px solid #eee;
+    }
+    .features li:before {
+      content: "✓ ";
+      color: #dd3333;
+      font-weight: bold;
+      margin-right: 8px;
+    }
+    .btn {
+      width: 100%;
+      padding: 12px;
+      background: #dd3333;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+      margin-top: 15px;
+    }
+    .btn:hover {
+      background: #c42929;
+    }
+    .terms {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      color: #333;
+    }
+    .terms h2 {
+      color: #dd3333;
+      margin-bottom: 20px;
+      font-size: 1.5em;
+    }
+    .terms h3 {
+      color: #dd3333;
+      margin-top: 15px;
+      margin-bottom: 10px;
+      font-size: 1.1em;
+    }
+    .terms p, .terms li {
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+    .terms ul {
+      margin-left: 20px;
+      margin-bottom: 15px;
+    }
+    footer {
+      text-align: center;
+      color: white;
+      margin-top: 40px;
+      padding: 20px;
+      opacity: 0.8;
+    }
+    .contact {
+      background: rgba(255,255,255,0.1);
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 20px;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🎬 NETFLIX ACCOUNT STORE</h1>
+      <p>Premium Netflix Accounts at Affordable Prices</p>
+    </header>
+
+    <div class="plans-grid">
+      <!-- 1 Day Plan -->
+      <div class="plan-card">
+        <div class="plan-header">
+          <h2>1 Day Access</h2>
+        </div>
+        <div class="price">₹15</div>
+        <ul class="features">
+          <li>24 Hour Access</li>
+          <li>Full Quality</li>
+          <li>Mobile + TV</li>
+          <li>Instant Activation</li>
+        </ul>
+        <button class="btn">Get Account</button>
+      </div>
+
+      <!-- 4 Days Plan -->
+      <div class="plan-card">
+        <div class="plan-header">
+          <h2>4 Days Access</h2>
+        </div>
+        <div class="price">₹45</div>
+        <ul class="features">
+          <li>4 Days Access</li>
+          <li>Full Quality</li>
+          <li>Mobile + TV</li>
+          <li>Instant Activation</li>
+        </ul>
+        <button class="btn">Get Account</button>
+      </div>
+
+      <!-- 7 Days Plan -->
+      <div class="plan-card">
+        <div class="plan-header">
+          <h2>1 Week Access</h2>
+        </div>
+        <div class="price">₹63</div>
+        <ul class="features">
+          <li>7 Days Access</li>
+          <li>Full Quality</li>
+          <li>Mobile + TV</li>
+          <li>Instant Activation</li>
+        </ul>
+        <button class="btn">Get Account</button>
+      </div>
+
+      <!-- 1 Month Plan - Featured -->
+      <div class="plan-card featured">
+        <div class="plan-header">
+          <h2>1 Month Access</h2>
+        </div>
+        <div class="price">₹299</div>
+        <ul class="features">
+          <li>30 Days Access</li>
+          <li>Full Quality (HD)</li>
+          <li>Mobile + TV (1 Device)</li>
+          <li>Instant Activation</li>
+          <li>Most Popular ⭐</li>
+        </ul>
+        <button class="btn">Get Account</button>
+      </div>
+    </div>
+
+    <div class="terms">
+      <h2>📋 Important Terms & Conditions</h2>
+      
+      <h3>🔒 Password Change</h3>
+      <p>After successful login, password will be <strong>INSTANTLY CHANGED</strong> for security. New credentials sent to your email.</p>
+
+      <h3>⛔ No Sharing</h3>
+      <p>Do NOT share credentials. Account sharing = revoked access immediately.</p>
+
+      <h3>❌ NO REFUND Policy</h3>
+      <p><strong>All payments are FINAL. NO refunds possible.</strong> Account validity from activation. Unused time cannot be carried forward.</p>
+
+      <h3>💰 Payment Final</h3>
+      <p>All payments final. UPI to <strong>neelav-das@fam</strong> = no refund possible.</p>
+
+      <h3>✅ Validity</h3>
+      <p>Plan validity from activation. Unused time cannot be carried forward.</p>
+
+      <h3>📞 Contact Us</h3>
+      <div class="contact">
+        <p><strong>Email:</strong> n4978110@gmail.com</p>
+        <p><strong>Phone:</strong> +91 8099339633</p>
+        <p><strong>UPI:</strong> neelav-das@fam</strong></p>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Netflix Account Store. All rights reserved.</p>
+      <p style="margin-top: 10px; opacity: 0.6;">This is not affiliated with Netflix Inc.</p>
+    </footer>
+  </div>
+
+  <!-- Payment Page Section -->
+  <div id="paymentPage" style="display: none; min-height: 100vh; background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%); padding: 20px;">
+    <div class="container" style="max-width: 600px; margin: 0 auto;">
+      <div style="background: white; border-radius: 15px; padding: 40px; box-shadow: 0 10px 30px rgba(0,0,0,0.2);">
+        <h2 style="color: #dd3333; text-align: center; margin-bottom: 30px; font-size: 1.8em;">Choose Payment Method</h2>
+        
+        <div style="background: #f9f9f9; padding: 15px; border-radius: 10px; margin-bottom: 25px; text-align: center;">
+          <p style="color: #333; margin: 5px 0;"><strong>Plan:</strong> <span id="selectedPlanName"></span></p>
+          <p style="color: #333; margin: 5px 0;"><strong>Amount:</strong> <span id="selectedAmount">₹0</span></p>
+        </div>
+
+        <!-- Online Payment Option -->
+        <div style="border: 2px solid #dd3333; border-radius: 10px; padding: 20px; margin-bottom: 20px; cursor: pointer;" onclick="selectPaymentMethod('online')">
+          <input type="radio" name="payment" id="online" value="online" checked> 
+          <label for="online" style="cursor: pointer; color: #333; font-weight: bold;">
+            💳 Pay Online (UPI)
+          </label>
+          <p style="color: #666; margin-top: 10px; margin-left: 25px;">Transfer via UPI - Instant & Secure</p>
+        </div>
+
+        <!-- Cash on Delivery Option -->
+        <div style="border: 2px solid #ddd; border-radius: 10px; padding: 20px; margin-bottom: 30px; cursor: pointer;" onclick="selectPaymentMethod('cod')" id="codOption">
+          <input type="radio" name="payment" id="cod" value="cod"> 
+          <label for="cod" style="cursor: pointer; color: #333; font-weight: bold;">
+            🚚 Cash on Delivery (COD)
+          </label>
+          <p style="color: #666; margin-top: 10px; margin-left: 25px;" id="codExtra">Extra Charge: +₹3 (Total: <span id="codTotal">₹0</span>)</p>
+        </div>
+
+        <!-- UPI Payment Details -->
+        <div id="upiDetails" style="background: #fff3cd; border-left: 4px solid #ffc107; padding: 20px; border-radius: 8px; margin-bottom: 20px; display: none;">
+          <h3 style="color: #856404; margin-top: 0;">📲 UPI Payment Details</h3>
+          <p style="color: #856404; margin: 10px 0;"><strong>UPI ID:</strong> <span style="background: white; padding: 8px 12px; border-radius: 5px; font-family: monospace; font-weight: bold;">neelav-das@fam</span></p>
+          <p style="color: #856404; margin: 10px 0;"><strong>Amount to Pay:</strong> <span style="font-size: 1.2em; font-weight: bold;" id="upiAmount">₹0</span></p>
+          <p style="color: #856404; font-size: 0.9em; margin-top: 15px;">✅ Send this amount via any UPI app (Google Pay, PhonePe, PayTM, etc.)</p>
+        </div>
+
+        <!-- Confirm Button -->
+        <button onclick="confirmPayment()" style="width: 100%; padding: 15px; background: #dd3333; color: white; border: none; border-radius: 8px; font-size: 1.1em; font-weight: bold; cursor: pointer; margin-bottom: 15px;">
+          Confirm & Proceed
+        </button>
+
+        <button onclick="goBackToPlans()" style="width: 100%; padding: 12px; background: #999; color: white; border: none; border-radius: 8px; font-size: 1em; font-weight: bold; cursor: pointer;">
+          ← Back to Plans
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let selectedPlan = null;
+    let selectedAmount = 0;
+    let selectedPaymentMethod = 'online';
+
+    // Handle Get Account Button Clicks
+    document.querySelectorAll('.btn').forEach((button, index) => {
+      button.onclick = function(e) {
+        e.preventDefault();
+        const card = button.closest('.plan-card');
+        const planName = card.querySelector('h2').innerText;
+        const price = card.querySelector('.price').innerText;
+        const priceValue = parseInt(price.replace(/[^0-9]/g, ''));
+
+        selectedPlan = planName;
+        selectedAmount = priceValue;
+
+        // Show payment page
+        document.getElementById('paymentPage').style.display = 'block';
+        document.querySelector('.container').style.display = 'none';
+        document.querySelector('header').style.display = 'none';
+        document.querySelector('footer').style.display = 'none';
+        document.querySelector('.terms').style.display = 'none';
+
+        // Update payment details
+        document.getElementById('selectedPlanName').innerText = planName;
+        document.getElementById('selectedAmount').innerText = price;
+        document.getElementById('upiAmount').innerText = price;
+        document.getElementById('codTotal').innerText = '₹' + (priceValue + 3);
+
+        // Show UPI details by default
+        document.getElementById('upiDetails').style.display = 'block';
+        
+        window.scrollTo(0, 0);
+      };
+    });
+
+    function selectPaymentMethod(method) {
+      selectedPaymentMethod = method;
+      document.getElementById('online').checked = method === 'online';
+      document.getElementById('cod').checked = method === 'cod';
+
+      const onlineDiv = document.querySelector('div[onclick="selectPaymentMethod(\'online\')"]');
+      const codDiv = document.querySelector('div[onclick="selectPaymentMethod(\'cod\')"]');
+
+      if (method === 'online') {
+        onlineDiv.style.borderColor = '#dd3333';
+        codDiv.style.borderColor = '#ddd';
+        document.getElementById('upiDetails').style.display = 'block';
+      } else {
+        onlineDiv.style.borderColor = '#ddd';
+        codDiv.style.borderColor = '#dd3333';
+        document.getElementById('upiDetails').style.display = 'none';
+      }
+    }
+
+    function confirmPayment() {
+      const finalAmount = selectedPaymentMethod === 'online' ? selectedAmount : (selectedAmount + 3);
+      const method = selectedPaymentMethod === 'online' ? 'Online Payment (UPI)' : 'Cash on Delivery';
+      
+      alert(`✅ Order Confirmed!\n\nPlan: ${selectedPlan}\nFinal Amount: ₹${finalAmount}\nPayment Method: ${method}\n\nWe will contact you shortly at the number provided.`);
+      goBackToPlans();
+    }
+
+    function goBackToPlans() {
+      selectedPaymentMethod = 'online';
+      document.getElementById('paymentPage').style.display = 'none';
+      document.querySelector('.container').style.display = 'block';
+      document.querySelector('header').style.display = 'block';
+      document.querySelector('footer').style.display = 'block';
+      document.querySelector('.terms').style.display = 'block';
+      window.scrollTo(0, 0);
+    }
+  </script></body>
+</html>
